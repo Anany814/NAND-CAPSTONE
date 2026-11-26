@@ -1,14 +1,13 @@
-
 # Hack Assembler
 # Nand2Tetris Capstone Project
-# Personal Number K = 55
+# Personal Number K = 84
 
 import os
 import re
 import sys
 
 
-K = 55
+K = 84
 
 PREDEFINED_SYMBOLS = {
     "SP": 0,

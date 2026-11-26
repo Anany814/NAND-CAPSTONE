@@ -1,7 +1,6 @@
-
- // Box.asm
- // K = 55
- // Starting row = 55
+// Box.asm
+ // K = 84
+ // Starting row = 84
  // Height = 20 rows
  // Width = 64 pixels
 
@@ -25,7 +24,7 @@
     M=0
 
 (DRAW_BOX)
-    @18144
+    @19072
     D=A
     @R0
     M=D
